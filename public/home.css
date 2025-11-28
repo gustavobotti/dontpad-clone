@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: normal;
+    color: #999;
+    margin-top: 30px;
+}
+
+#pathToGo {
+    margin: 20px 0;
+}
+
+#pathToGo form {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+}
+
+#pathToGo form > div {
+    display: flex;
+    align-items: stretch;
+    margin-right: 10px;
+}
+
+.prefix {
+    font-size: 16px;
+    color: #666;
+    margin: 0;
+    padding: 10px 15px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    border-right: none;
+    display: flex;
+    align-items: center;
+}
+
+#search {
+    font-size: 16px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 0 4px 4px 0;
+    outline: none;
+    min-width: 200px;
+    text-align: left;
+}
+
+#search::placeholder {
+    font-style: italic;
+}
+
+#search:focus {
+    border-color: #999;
+}
+
+button[type="submit"] {
+    font-size: 16px;
+    padding: 10px 25px;
+    background: #f5f5f5;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background: #e8e8e8;
+    border-color: #999;
+}
+
+footer {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+footer div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer a:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+.spacer {
+    color: #ccc;
+}
+
+#copyright {
+    font-size: 12px;
+    color: #999;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+    
+    h2 {
+        font-size: 16px;
+    }
+    
+    #pathToGo form {
+        padding: 0 10px;
+        flex-wrap: nowrap;
+    }
+    
+    #pathToGo form > div {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    .prefix {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+    
+    #search {
+        font-size: 14px;
+        padding: 8px 10px;
+        min-width: 0;
+        flex: 1;
+    }
+    
+    button[type="submit"] {
+        font-size: 14px;
+        padding: 8px 15px;
+        white-space: nowrap;
+    }
+}

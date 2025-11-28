@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dontpad Clone</title>
+    <link rel="stylesheet" href="/editor.css">
+</head>
+<body>
+    <div class="container">
+        <textarea id="content" placeholder="Start typing..."></textarea>
+        <div class="status" id="status">Ready</div>
+    </div>
+
+    <div class="background-overlay" id="conflictModal" style="display: none;">
+        <div class="modal">
+            <h2>Alert</h2>
+            <div class="modal-body">
+                <p>This page was changed on a different browser tab while you were typing</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-keep" id="btnDiscard">Discard my changes</button>
+                <button class="btn" id="btnOverride">Override other changes and save mine</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/editor.js"></script>
+</body>
+</html>
